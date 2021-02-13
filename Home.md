@@ -8,3 +8,6 @@ Here you will find all the documentation for the game 'VitaminRush'.
   1. [[Home|Home]]
 * Gameplay
   1. [[Mechanics|Mechanics]]
+  1. [[Mechanics|Mechanics]]
+  1. [[Mechanics|Mechanics]]
+  1. [[Mechanics|Mechanics]]
