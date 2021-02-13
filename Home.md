@@ -4,7 +4,7 @@ Here you will find all the documentation for the game 'VitaminRush'.
 
 
 ***
-General
+* General
   [[Home|Home]]
-Gameplay
+* Gameplay
   [[Mechanics|Mechanics]]
